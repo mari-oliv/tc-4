@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python/venv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Artefatos/modelos
+best_lstm_artifact.pkl
+*.pkl
+
+# Logs
+*.log
